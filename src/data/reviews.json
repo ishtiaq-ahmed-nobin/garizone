@@ -1,0 +1,10 @@
+[
+  { "id": 1, "product_id": 1, "user_name": "Sarah M.", "rating": 5, "comment": "My kids spent hours building with these! Great quality bricks.", "created_at": "2026-06-15" },
+  { "id": 2, "product_id": 1, "user_name": "Ahmed K.", "rating": 4, "comment": "Good variety of pieces. Could use more colors.", "created_at": "2026-06-10" },
+  { "id": 3, "product_id": 3, "user_name": "Rahim H.", "rating": 5, "comment": "The track is huge! My son loves the loop. Great value!", "created_at": "2026-06-20" },
+  { "id": 4, "product_id": 5, "user_name": "Fatima B.", "rating": 5, "comment": "So soft and cuddly! My daughter takes it everywhere.", "created_at": "2026-06-18" },
+  { "id": 5, "product_id": 7, "user_name": "Jamal P.", "rating": 4, "comment": "Fast car and good battery life. Controls could be more responsive.", "created_at": "2026-06-12" },
+  { "id": 6, "product_id": 10, "user_name": "Nadia T.", "rating": 5, "comment": "Great detail on the figures. My son loves superheroes!", "created_at": "2026-06-22" },
+  { "id": 7, "product_id": 11, "user_name": "Hasan M.", "rating": 4, "comment": "Perfect introduction to Monopoly. The kids love playing.", "created_at": "2026-06-08" },
+  { "id": 8, "product_id": 4, "user_name": "Ayesha R.", "rating": 5, "comment": "Educational and fun! My 2-year-old learned her ABCs.", "created_at": "2026-06-25" }
+]

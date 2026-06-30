@@ -1,0 +1,10 @@
+[
+  { "id": 1, "name": "Educational Toys", "slug": "educational-toys", "description": "Learn while you play", "image": "https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?w=400", "parent_id": null, "sort_order": 1 },
+  { "id": 2, "name": "Action Figures", "slug": "action-figures", "description": "Superheroes and more", "image": "https://images.unsplash.com/photo-1608889335941-32ac5f2041b9?w=400", "parent_id": null, "sort_order": 2 },
+  { "id": 3, "name": "Dolls & Playsets", "slug": "dolls-playsets", "description": "Dream big with dolls", "image": "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=400", "parent_id": null, "sort_order": 3 },
+  { "id": 4, "name": "Puzzles & Board Games", "slug": "puzzles-board-games", "description": "Fun for the whole family", "image": "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=400", "parent_id": null, "sort_order": 4 },
+  { "id": 5, "name": "Soft Toys", "slug": "soft-toys", "description": "Cuddly companions", "image": "https://images.unsplash.com/photo-1560343090-f0409e92791a?w=400", "parent_id": null, "sort_order": 5 },
+  { "id": 6, "name": "Building Blocks", "slug": "building-blocks", "description": "Build your imagination", "image": "https://images.unsplash.com/photo-1558060370-d644479cb6f7?w=400", "parent_id": null, "sort_order": 6 },
+  { "id": 7, "name": "Remote Control Toys", "slug": "remote-control-toys", "description": "Take control", "image": "https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=400", "parent_id": null, "sort_order": 7 },
+  { "id": 8, "name": "Ride-On Toys", "slug": "ride-on-toys", "description": "Adventure awaits", "image": "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=400", "parent_id": null, "sort_order": 8 }
+]

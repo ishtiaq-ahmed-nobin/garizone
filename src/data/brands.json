@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Lego", "slug": "lego", "logo": "", "description": "Iconic building blocks" },
+  { "id": 2, "name": "Barbie", "slug": "barbie", "logo": "", "description": "Dream big with Barbie" },
+  { "id": 3, "name": "Hot Wheels", "slug": "hot-wheels", "logo": "", "description": "Speed and style" },
+  { "id": 4, "name": "Fisher-Price", "slug": "fisher-price", "logo": "", "description": "Baby and toddler toys" },
+  { "id": 5, "name": "Hasbro", "slug": "hasbro", "logo": "", "description": "Family fun" },
+  { "id": 6, "name": "Mattel", "slug": "mattel", "logo": "", "description": "World's leading toy company" }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "title_en": "New Arrivals Are Here!",
+    "title_bn": "নতুন পণ্য এসেছে!",
+    "subtitle_en": "Discover the latest toys for endless fun",
+    "subtitle_bn": "অফুরন্ত মজার জন্য最新 খেলনা আবিষ্কার করুন",
+    "bg": "https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?w=1200",
+    "btn_text_en": "Shop Now",
+    "btn_text_bn": "এখনই কিনুন",
+    "btn_link": "/shop"
+  },
+  {
+    "id": 2,
+    "title_en": "50% Off Best Sellers!",
+    "title_bn": "সেরা বিক্রিত পণ্যে ৫০% ছাড়!",
+    "subtitle_en": "Limited time offer on top-rated toys",
+    "subtitle_bn": "সর্বোচ্চ রেটিং খেলনায় সীমিত সময়ের অফার",
+    "bg": "https://images.unsplash.com/photo-1558060370-d644479cb6f7?w=1200",
+    "btn_text_en": "View Deals",
+    "btn_text_bn": "অফার দেখুন",
+    "btn_link": "/shop?deals=1"
+  },
+  {
+    "id": 3,
+    "title_en": "Educational Toys Sale!",
+    "title_bn": "শিক্ষামূলক খেলনায় ছাড়!",
+    "subtitle_en": "Learn while you play - up to 40% off",
+    "subtitle_bn": "খেলতে খেলতে শিখুন - ৪০% পর্যন্ত ছাড়",
+    "bg": "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=1200",
+    "btn_text_en": "Explore",
+    "btn_text_bn": "ঘুরে দেখুন",
+    "btn_link": "/shop/category/educational-toys"
+  }
+]

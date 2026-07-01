@@ -7,7 +7,7 @@ export default function About() {
       <h1 className="text-4xl font-bold mb-6">{t.about.title}</h1>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
         <div>
-          <img src="https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?w=600" alt="About GariZone" className="w-full rounded-xl shadow-sm" />
+          <img src="https://images.unsplash.com/photo-1599623560574-39d485900c95?w=600" alt="About GariZone" className="w-full rounded-xl shadow-sm" />
         </div>
         <div>
           <h2 className="text-2xl font-bold mb-3">{t.about.story}</h2>

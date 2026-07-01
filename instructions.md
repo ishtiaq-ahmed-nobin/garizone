@@ -232,7 +232,7 @@ https://images.unsplash.com/photo-1575379579226-f667e8d0c1b3?w=500  (car toy)
 https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=500  (puzzle)
 https://images.unsplash.com/photo-1516627145497-ae69fae8fb66?w=500  (soft toy)
 https://images.unsplash.com/photo-1596460107916-430c021c7ecc?w=500  (educational)
-https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=500  (robot)
+https://images.unsplash.com/photo-1621344301800-0dae3dee2769?w=500  (robot)
 https://images.unsplash.com/photo-1597502181890-0fbd0b35937e?w=500  (board game)
 ```
 

@@ -1,5 +1,26 @@
 [
   {
+    "id": 14,
+    "name": "Police Car Toy",
+    "slug": "police-car-toy",
+    "description": "Police Car Toy with Light and Sound, 1:36 Car Toy for 3+ Years Old Boy and Girl Gift",
+    "short_description": "Police Car Toy with Light and Sound,",
+    "price": 999,
+    "discount_price": 750,
+    "category_id": 1,
+    "brand_id": null,
+    "age_group": "4+",
+    "stock": 35,
+    "sku": "ART-009",
+    "images": [
+      "https://images.unsplash.com/photo-1563122205-5196218aa318?w=500",
+      "https://images.unsplash.com/photo-1651288297626-296cf70acc28?w=500"
+    ],
+    "featured": false,
+    "best_seller": false,
+    "new_arrival": true
+  },
+  {
     "id": 1,
     "name": "Lego Classic Creative Bricks",
     "slug": "lego-classic-creative-bricks",
@@ -246,27 +267,6 @@
     "images": [
       "https://images.unsplash.com/photo-1599623560574-39d485900c95?w=500",
       "https://images.unsplash.com/photo-1558060370-d644479cb6f7?w=500"
-    ],
-    "featured": false,
-    "best_seller": false,
-    "new_arrival": true
-  },
-  {
-    "id": 13,
-    "name": "Police Car Toy",
-    "slug": "police-car-toy",
-    "description": "Police Car Toy with Light and Sound, 1:36 Car Toy for 3+ Years Old Boy and Girl Gift",
-    "short_description": "Police Car Toy with Light and Sound,",
-    "price": 999,
-    "discount_price": 750,
-    "category_id": 1,
-    "brand_id": null,
-    "age_group": "4+",
-    "stock": 35,
-    "sku": "ART-009",
-    "images": [
-      "https://images.unsplash.com/photo-1563122205-5196218aa318?w=500",
-      "https://images.unsplash.com/photo-1651288297626-296cf70acc28?w=500"
     ],
     "featured": false,
     "best_seller": false,
